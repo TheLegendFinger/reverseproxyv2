@@ -1,0 +1,14 @@
+{
+  "name": "reverse-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-target reverse proxy. Runs on Vercel or as a local Node server.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  }
+}
